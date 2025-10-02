@@ -1,0 +1,65 @@
+.flexContainer2{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+
+nav{
+    background-image: url(../recursos/imagenes/ImagenFondoEj2.avif);
+    height: 470px;
+
+}
+
+
+.buttonMenu{
+    background-color: transparent;
+    border: 0;
+    margin-right: 25px;
+    margin-top: 20px;
+}
+
+.botonSeleccionado{
+    background-color: #310610;
+    border-radius: 15px;
+    color: white;
+    padding: 5px;
+    width: 125px;
+}
+
+.divTextoConfig{
+    margin-left: 25%;
+    margin-top: 100px;
+}
+
+h3{
+    margin-top: 0px;
+}
+
+img{
+    width: 270px;
+    height: 200px;
+    border-radius: 10px ;
+    margin-bottom: 0px;
+}
+
+.buttonDiscovered{
+    border-radius: 20px;
+    background-color: transparent;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.divImagenes{
+    text-align: center;
+    margin-top: 30px;
+}
+
+p{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}

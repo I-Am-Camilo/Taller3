@@ -1,0 +1,46 @@
+body {
+    background-color: white;
+    margin-left: 30px;
+
+}
+
+
+.flexContainer {
+    display: flex;
+    gap: 25px;
+    background-color: white;
+
+}
+
+div > div {
+    background-color: white;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    margin: 0;
+}
+
+.bordeDiv{
+    border: 5px solid #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    margin: 0;
+}
+
+.boton {
+    height: 30px;
+    margin-top: 0px;
+    margin: 20px;
+}
+
+button {
+    background-color: gray;
+    color: white;
+}
+
+h2 {
+    margin: 20px;
+}
+
+p {
+    margin: 20px;
+    margin-bottom: 0px;
+}
